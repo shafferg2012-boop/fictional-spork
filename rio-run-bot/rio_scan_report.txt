@@ -1,0 +1,1444 @@
+{
+  "title": "Rio Run \u2013 The White House",
+  "url": "https://www.whitehouse.gov/arcade/rio-run/",
+  "viewport": {
+    "width": 1440,
+    "height": 1000
+  },
+  "pageText": "Skip to content\nDownload the Official White House App \u2022 Real-Time News \u2022 Live Updates \u2022 A Direct Line to the Administration \u2192\nDownload the Official White House App \u2022 Real-Time News \u2022 Live Updates \u2022 A Direct Line to the Administration \u2192\nDownload the Official White House App \u2022 Real-Time News \u2022 Live Updates \u2022 A Direct Line to the Administration \u2192\nMENU\nSEARCH\nNEWS\nGALLERY\nLIVESTREAM\nTRANSPARENCY\nSAVE AMERICA\nTRUMP ACCOUNTS\nTRUMP TV\nCONTACT\nOFFICIAL WHITE HOUSE APP\n365 DAYS OF WINS\n\u266a\nSound on\narrows or WASD to steer \u00b7 M mute \u00b7 R restart\nABOUT\nAdministration\nContact\nInternships\nStay Informed\nPrivacy Policy\nMEDIA\nNews\nGallery\nVideo Library\nMedia Offenders\nWhite House Wire\nINITIATIVES\nFreedom 250\nInvestments\nWorking Families Tax Cuts\nSI.gov\nDOGE\nSUBSCRIBE TO THE WH NEWSLETTER\nPlease leave blank. \n Click here or text 45470 to receive updates\nDOWNLOAD THE WHITE HOUSE APP:\nAvailable On The App Store\nGet It On Google Play\nGET UPDATES STRAIGHT TO YOUR DESKTOP\nAVAILABLE ON\nDownload Browser Extension\nX\nInstagram\nTikTok\nShare Icon\nShare Icon\nFacebook\nYouTube\nReady. Press an arrow key to set off.",
+  "canvases": [
+    {
+      "width": 1440,
+      "height": 956,
+      "position": {
+        "x": 0,
+        "y": 154,
+        "width": 1440,
+        "height": 956,
+        "right": 1440,
+        "bottom": 1110
+      }
+    }
+  ],
+  "buttons": [
+    {
+      "text": "MENU",
+      "aria": null,
+      "position": {
+        "x": 28,
+        "y": 48,
+        "width": 99,
+        "height": 44,
+        "right": 127,
+        "bottom": 92
+      }
+    },
+    {
+      "text": "SEARCH",
+      "aria": null,
+      "position": {
+        "x": 1291,
+        "y": 48,
+        "width": 121,
+        "height": 44,
+        "right": 1412,
+        "bottom": 92
+      }
+    },
+    {
+      "text": "",
+      "aria": null,
+      "position": {
+        "x": 1368,
+        "y": 48,
+        "width": 44,
+        "height": 44,
+        "right": 1412,
+        "bottom": 92
+      }
+    },
+    {
+      "text": "",
+      "aria": null,
+      "position": {
+        "x": 0,
+        "y": 110,
+        "width": 39,
+        "height": 45,
+        "right": 39,
+        "bottom": 155
+      }
+    },
+    {
+      "text": "",
+      "aria": null,
+      "position": {
+        "x": 1401,
+        "y": 110,
+        "width": 39,
+        "height": 45,
+        "right": 1440,
+        "bottom": 155
+      }
+    },
+    {
+      "text": "\n\t\t\t\n    \n    \n\n\t\t\tClose\n\t\t",
+      "aria": null,
+      "position": {
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "right": 0,
+        "bottom": 0
+      }
+    },
+    {
+      "text": "\u266a\nSound on",
+      "aria": null,
+      "position": {
+        "x": 12,
+        "y": 1118,
+        "width": 87,
+        "height": 28,
+        "right": 99,
+        "bottom": 1146
+      }
+    },
+    {
+      "text": "\u25b2",
+      "aria": null,
+      "position": {
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "right": 0,
+        "bottom": 0
+      }
+    },
+    {
+      "text": "\u25c0",
+      "aria": null,
+      "position": {
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "right": 0,
+        "bottom": 0
+      }
+    },
+    {
+      "text": "\u25b6",
+      "aria": null,
+      "position": {
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "right": 0,
+        "bottom": 0
+      }
+    },
+    {
+      "text": "\u25bc",
+      "aria": null,
+      "position": {
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "right": 0,
+        "bottom": 0
+      }
+    },
+    {
+      "text": "Notifications are blocked in your browser settings",
+      "aria": null,
+      "position": {
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "right": 0,
+        "bottom": 0
+      }
+    }
+  ],
+  "images": [
+    {
+      "src": "https://www.whitehouse.gov/wp-content/themes/whitehouse/assets/img/whitehouse-47-logo.webp",
+      "position": {
+        "x": 666,
+        "y": 47,
+        "width": 109,
+        "height": 46,
+        "right": 774,
+        "bottom": 93
+      }
+    },
+    {
+      "src": "https://www.whitehouse.gov/wp-content/themes/whitehouse/assets/img/whitehouse-47-logo-blue.webp",
+      "position": {
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "right": 0,
+        "bottom": 0
+      }
+    },
+    {
+      "src": "https://www.whitehouse.gov/wp-content/uploads/2026/04/WH-Mobile-App.png?resize=535,600",
+      "position": {
+        "x": 1012,
+        "y": -351,
+        "width": 184,
+        "height": 184,
+        "right": 1196,
+        "bottom": -167
+      }
+    },
+    {
+      "src": "https://www.whitehouse.gov/wp-content/uploads/2026/01/54986761298_15680bb214_o.jpg?w=419",
+      "position": {
+        "x": 1216,
+        "y": -351,
+        "width": 184,
+        "height": 184,
+        "right": 1400,
+        "bottom": -167
+      }
+    },
+    {
+      "src": "https://www.whitehouse.gov/wp-content/uploads/2026/01/President-Donald-Trump-Official-Presidential-Portrait.png-1-1.jpg?resize=541,600",
+      "position": {
+        "x": 1012,
+        "y": -351,
+        "width": 184,
+        "height": 184,
+        "right": 1196,
+        "bottom": -167
+      }
+    },
+    {
+      "src": "https://www.whitehouse.gov/wp-content/uploads/2026/01/Vice-President-J.D.-Vance.jpg-1.jpg?resize=540,600",
+      "position": {
+        "x": 1216,
+        "y": -351,
+        "width": 184,
+        "height": 184,
+        "right": 1400,
+        "bottom": -167
+      }
+    },
+    {
+      "src": "https://www.whitehouse.gov/wp-content/uploads/2026/01/54986761568_b5b3e6aa96_o-1.jpg?resize=540,600",
+      "position": {
+        "x": 1012,
+        "y": -351,
+        "width": 184,
+        "height": 184,
+        "right": 1196,
+        "bottom": -167
+      }
+    },
+    {
+      "src": "https://www.whitehouse.gov/wp-content/uploads/2026/04/WH-Mobile-App.png?resize=535,600",
+      "position": {
+        "x": 1216,
+        "y": -351,
+        "width": 184,
+        "height": 184,
+        "right": 1400,
+        "bottom": -167
+      }
+    },
+    {
+      "src": "https://www.whitehouse.gov/wp-content/uploads/2026/01/Screenshot-2026-01-21-at-10.13.23-AM-3.jpg?resize=540,600",
+      "position": {
+        "x": 1012,
+        "y": -351,
+        "width": 184,
+        "height": 184,
+        "right": 1196,
+        "bottom": -167
+      }
+    },
+    {
+      "src": "https://www.whitehouse.gov/wp-content/uploads/2026/01/Screenshot-2026-01-21-at-10.36.30-AM-2.jpg?resize=540,600",
+      "position": {
+        "x": 1216,
+        "y": -351,
+        "width": 184,
+        "height": 184,
+        "right": 1400,
+        "bottom": -167
+      }
+    },
+    {
+      "src": "https://www.whitehouse.gov/wp-content/uploads/2026/01/Group-633658.jpg?resize=540,600",
+      "position": {
+        "x": 1012,
+        "y": -351,
+        "width": 184,
+        "height": 184,
+        "right": 1196,
+        "bottom": -167
+      }
+    },
+    {
+      "src": "https://www.whitehouse.gov/wp-content/uploads/2026/01/Screenshot-2026-01-21-at-10.39.15-AM-1.jpg?resize=540,600",
+      "position": {
+        "x": 1216,
+        "y": -351,
+        "width": 184,
+        "height": 184,
+        "right": 1400,
+        "bottom": -167
+      }
+    },
+    {
+      "src": "https://www.whitehouse.gov/wp-content/uploads/2026/01/Screenshot-2025-04-10-at-11.52.53-AM-7-1.jpg?resize=600,518",
+      "position": {
+        "x": 1012,
+        "y": -351,
+        "width": 184,
+        "height": 184,
+        "right": 1196,
+        "bottom": -167
+      }
+    },
+    {
+      "src": "https://www.whitehouse.gov/wp-content/uploads/2026/01/White-House-State-Ballroom-Interior-View-Looking-South-Up.jpeg-1.jpg?resize=540,600",
+      "position": {
+        "x": 1216,
+        "y": -351,
+        "width": 184,
+        "height": 184,
+        "right": 1400,
+        "bottom": -167
+      }
+    },
+    {
+      "src": "https://www.whitehouse.gov/wp-content/uploads/2026/08/apple.png",
+      "position": {
+        "x": 995,
+        "y": 1377,
+        "width": 12,
+        "height": 12,
+        "right": 1007,
+        "bottom": 1389
+      }
+    },
+    {
+      "src": "https://www.whitehouse.gov/wp-content/uploads/2026/08/play.png",
+      "position": {
+        "x": 1235,
+        "y": 1377,
+        "width": 12,
+        "height": 12,
+        "right": 1247,
+        "bottom": 1389
+      }
+    },
+    {
+      "src": "https://www.whitehouse.gov/wp-content/uploads/2026/08/chrome.png",
+      "position": {
+        "x": 1386,
+        "y": 1423,
+        "width": 13,
+        "height": 13,
+        "right": 1399,
+        "bottom": 1436
+      }
+    },
+    {
+      "src": "https://www.whitehouse.gov/wp-content/uploads/2026/08/safari.png",
+      "position": {
+        "x": 1344,
+        "y": 1442,
+        "width": 13,
+        "height": 13,
+        "right": 1357,
+        "bottom": 1455
+      }
+    },
+    {
+      "src": "https://www.whitehouse.gov/wp-content/uploads/2026/08/firefox.png",
+      "position": {
+        "x": 1363,
+        "y": 1442,
+        "width": 13,
+        "height": 13,
+        "right": 1376,
+        "bottom": 1455
+      }
+    },
+    {
+      "src": "https://www.whitehouse.gov/wp-content/uploads/2026/08/exten.png",
+      "position": {
+        "x": 991,
+        "y": 1467,
+        "width": 12,
+        "height": 12,
+        "right": 1003,
+        "bottom": 1479
+      }
+    }
+  ],
+  "elements": [
+    {
+      "tag": "DIV",
+      "id": "",
+      "className": "wp-site-blocks",
+      "position": {
+        "x": 0,
+        "y": 0,
+        "width": 1440,
+        "height": 1693,
+        "right": 1440,
+        "bottom": 1693
+      }
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "className": "wp-block-whitehouse-header wp-block-whitehouse-header-v2 immersive-active is-ready",
+      "position": {
+        "x": 0,
+        "y": 30,
+        "width": 1440,
+        "height": 125,
+        "right": 1440,
+        "bottom": 155
+      }
+    },
+    {
+      "tag": "DIV",
+      "id": "wp-block-whitehouse-header-6__menu",
+      "className": "wp-block-whitehouse-header__menu",
+      "position": {
+        "x": 0,
+        "y": -394,
+        "width": 1440,
+        "height": 549,
+        "right": 1440,
+        "bottom": 155
+      }
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "className": "wp-block-whitehouse-header__menu-content",
+      "position": {
+        "x": 40,
+        "y": -351,
+        "width": 1360,
+        "height": 482,
+        "right": 1400,
+        "bottom": 131
+      }
+    },
+    {
+      "tag": "NAV",
+      "id": "",
+      "className": "wp-block-whitehouse-header__menu-navigation",
+      "position": {
+        "x": 40,
+        "y": -351,
+        "width": 952,
+        "height": 482,
+        "right": 992,
+        "bottom": 131
+      }
+    },
+    {
+      "tag": "UL",
+      "id": "menu-popover-navigation",
+      "className": "menu",
+      "position": {
+        "x": 40,
+        "y": -351,
+        "width": 297,
+        "height": 482,
+        "right": 337,
+        "bottom": 131
+      }
+    },
+    {
+      "tag": "UL",
+      "id": "",
+      "className": "sub-menu",
+      "position": {
+        "x": 367,
+        "y": -351,
+        "width": 297,
+        "height": 482,
+        "right": 665,
+        "bottom": 131
+      }
+    },
+    {
+      "tag": "UL",
+      "id": "",
+      "className": "sub-menu",
+      "position": {
+        "x": 695,
+        "y": -351,
+        "width": 297,
+        "height": 482,
+        "right": 992,
+        "bottom": 131
+      }
+    },
+    {
+      "tag": "UL",
+      "id": "",
+      "className": "sub-menu",
+      "position": {
+        "x": 695,
+        "y": -351,
+        "width": 297,
+        "height": 482,
+        "right": 992,
+        "bottom": 131
+      }
+    },
+    {
+      "tag": "UL",
+      "id": "",
+      "className": "sub-menu",
+      "position": {
+        "x": 367,
+        "y": -351,
+        "width": 297,
+        "height": 482,
+        "right": 665,
+        "bottom": 131
+      }
+    },
+    {
+      "tag": "UL",
+      "id": "",
+      "className": "sub-menu",
+      "position": {
+        "x": 695,
+        "y": -351,
+        "width": 297,
+        "height": 482,
+        "right": 992,
+        "bottom": 131
+      }
+    },
+    {
+      "tag": "UL",
+      "id": "",
+      "className": "sub-menu",
+      "position": {
+        "x": 367,
+        "y": -351,
+        "width": 297,
+        "height": 482,
+        "right": 665,
+        "bottom": 131
+      }
+    },
+    {
+      "tag": "UL",
+      "id": "",
+      "className": "sub-menu",
+      "position": {
+        "x": 367,
+        "y": -351,
+        "width": 297,
+        "height": 482,
+        "right": 665,
+        "bottom": 131
+      }
+    },
+    {
+      "tag": "UL",
+      "id": "",
+      "className": "sub-menu",
+      "position": {
+        "x": 695,
+        "y": -351,
+        "width": 297,
+        "height": 482,
+        "right": 992,
+        "bottom": 131
+      }
+    },
+    {
+      "tag": "UL",
+      "id": "",
+      "className": "sub-menu",
+      "position": {
+        "x": 695,
+        "y": -351,
+        "width": 297,
+        "height": 482,
+        "right": 992,
+        "bottom": 131
+      }
+    },
+    {
+      "tag": "UL",
+      "id": "",
+      "className": "sub-menu",
+      "position": {
+        "x": 695,
+        "y": -351,
+        "width": 297,
+        "height": 482,
+        "right": 992,
+        "bottom": 131
+      }
+    },
+    {
+      "tag": "UL",
+      "id": "",
+      "className": "sub-menu",
+      "position": {
+        "x": 695,
+        "y": -351,
+        "width": 297,
+        "height": 482,
+        "right": 992,
+        "bottom": 131
+      }
+    },
+    {
+      "tag": "UL",
+      "id": "",
+      "className": "sub-menu",
+      "position": {
+        "x": 367,
+        "y": -351,
+        "width": 297,
+        "height": 482,
+        "right": 665,
+        "bottom": 131
+      }
+    },
+    {
+      "tag": "UL",
+      "id": "",
+      "className": "sub-menu",
+      "position": {
+        "x": 695,
+        "y": -351,
+        "width": 297,
+        "height": 482,
+        "right": 992,
+        "bottom": 131
+      }
+    },
+    {
+      "tag": "UL",
+      "id": "",
+      "className": "sub-menu",
+      "position": {
+        "x": 695,
+        "y": -351,
+        "width": 297,
+        "height": 482,
+        "right": 992,
+        "bottom": 131
+      }
+    },
+    {
+      "tag": "UL",
+      "id": "",
+      "className": "sub-menu",
+      "position": {
+        "x": 367,
+        "y": -351,
+        "width": 297,
+        "height": 482,
+        "right": 665,
+        "bottom": 131
+      }
+    },
+    {
+      "tag": "UL",
+      "id": "",
+      "className": "sub-menu",
+      "position": {
+        "x": 695,
+        "y": -351,
+        "width": 297,
+        "height": 482,
+        "right": 992,
+        "bottom": 131
+      }
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "className": "wp-block-whitehouse-header__menu-features",
+      "position": {
+        "x": 1012,
+        "y": -351,
+        "width": 388,
+        "height": 482,
+        "right": 1400,
+        "bottom": 131
+      }
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "className": "wp-block-whitehouse-header__menu-features-content",
+      "position": {
+        "x": 1012,
+        "y": -351,
+        "width": 388,
+        "height": 220,
+        "right": 1400,
+        "bottom": -131
+      }
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "className": "wp-block-whitehouse-header__menu-feature-sentinel",
+      "position": {
+        "x": 1012,
+        "y": -351,
+        "width": 184,
+        "height": 220,
+        "right": 1196,
+        "bottom": -131
+      }
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "className": "wp-block-whitehouse-header__menu-feature-sentinel",
+      "position": {
+        "x": 1216,
+        "y": -351,
+        "width": 184,
+        "height": 220,
+        "right": 1400,
+        "bottom": -131
+      }
+    },
+    {
+      "tag": "A",
+      "id": "",
+      "className": "wp-block-whitehouse-header__menu-feature is-active",
+      "position": {
+        "x": 1012,
+        "y": -351,
+        "width": 184,
+        "height": 232,
+        "right": 1196,
+        "bottom": -119
+      }
+    },
+    {
+      "tag": "IMG",
+      "id": "",
+      "className": "attachment-large size-large",
+      "position": {
+        "x": 1012,
+        "y": -351,
+        "width": 184,
+        "height": 184,
+        "right": 1196,
+        "bottom": -167
+      }
+    },
+    {
+      "tag": "A",
+      "id": "",
+      "className": "wp-block-whitehouse-header__menu-feature is-active",
+      "position": {
+        "x": 1216,
+        "y": -351,
+        "width": 184,
+        "height": 220,
+        "right": 1400,
+        "bottom": -131
+      }
+    },
+    {
+      "tag": "IMG",
+      "id": "",
+      "className": "attachment-large size-large",
+      "position": {
+        "x": 1216,
+        "y": -351,
+        "width": 184,
+        "height": 184,
+        "right": 1400,
+        "bottom": -167
+      }
+    },
+    {
+      "tag": "A",
+      "id": "",
+      "className": "wp-block-whitehouse-header__menu-feature",
+      "position": {
+        "x": 1012,
+        "y": -351,
+        "width": 184,
+        "height": 232,
+        "right": 1196,
+        "bottom": -119
+      }
+    },
+    {
+      "tag": "IMG",
+      "id": "",
+      "className": "attachment-large size-large",
+      "position": {
+        "x": 1012,
+        "y": -351,
+        "width": 184,
+        "height": 184,
+        "right": 1196,
+        "bottom": -167
+      }
+    },
+    {
+      "tag": "A",
+      "id": "",
+      "className": "wp-block-whitehouse-header__menu-feature",
+      "position": {
+        "x": 1216,
+        "y": -351,
+        "width": 184,
+        "height": 232,
+        "right": 1400,
+        "bottom": -119
+      }
+    },
+    {
+      "tag": "IMG",
+      "id": "",
+      "className": "attachment-large size-large",
+      "position": {
+        "x": 1216,
+        "y": -351,
+        "width": 184,
+        "height": 184,
+        "right": 1400,
+        "bottom": -167
+      }
+    },
+    {
+      "tag": "A",
+      "id": "",
+      "className": "wp-block-whitehouse-header__menu-feature",
+      "position": {
+        "x": 1012,
+        "y": -351,
+        "width": 184,
+        "height": 220,
+        "right": 1196,
+        "bottom": -131
+      }
+    },
+    {
+      "tag": "IMG",
+      "id": "",
+      "className": "attachment-large size-large",
+      "position": {
+        "x": 1012,
+        "y": -351,
+        "width": 184,
+        "height": 184,
+        "right": 1196,
+        "bottom": -167
+      }
+    },
+    {
+      "tag": "A",
+      "id": "",
+      "className": "wp-block-whitehouse-header__menu-feature",
+      "position": {
+        "x": 1216,
+        "y": -351,
+        "width": 184,
+        "height": 232,
+        "right": 1400,
+        "bottom": -119
+      }
+    },
+    {
+      "tag": "IMG",
+      "id": "",
+      "className": "attachment-large size-large",
+      "position": {
+        "x": 1216,
+        "y": -351,
+        "width": 184,
+        "height": 184,
+        "right": 1400,
+        "bottom": -167
+      }
+    },
+    {
+      "tag": "A",
+      "id": "",
+      "className": "wp-block-whitehouse-header__menu-feature",
+      "position": {
+        "x": 1012,
+        "y": -351,
+        "width": 184,
+        "height": 232,
+        "right": 1196,
+        "bottom": -119
+      }
+    },
+    {
+      "tag": "IMG",
+      "id": "",
+      "className": "attachment-large size-large",
+      "position": {
+        "x": 1012,
+        "y": -351,
+        "width": 184,
+        "height": 184,
+        "right": 1196,
+        "bottom": -167
+      }
+    },
+    {
+      "tag": "A",
+      "id": "",
+      "className": "wp-block-whitehouse-header__menu-feature",
+      "position": {
+        "x": 1216,
+        "y": -351,
+        "width": 184,
+        "height": 232,
+        "right": 1400,
+        "bottom": -119
+      }
+    },
+    {
+      "tag": "IMG",
+      "id": "",
+      "className": "attachment-large size-large",
+      "position": {
+        "x": 1216,
+        "y": -351,
+        "width": 184,
+        "height": 184,
+        "right": 1400,
+        "bottom": -167
+      }
+    },
+    {
+      "tag": "A",
+      "id": "",
+      "className": "wp-block-whitehouse-header__menu-feature",
+      "position": {
+        "x": 1012,
+        "y": -351,
+        "width": 184,
+        "height": 220,
+        "right": 1196,
+        "bottom": -131
+      }
+    },
+    {
+      "tag": "IMG",
+      "id": "",
+      "className": "attachment-large size-large",
+      "position": {
+        "x": 1012,
+        "y": -351,
+        "width": 184,
+        "height": 184,
+        "right": 1196,
+        "bottom": -167
+      }
+    },
+    {
+      "tag": "A",
+      "id": "",
+      "className": "wp-block-whitehouse-header__menu-feature",
+      "position": {
+        "x": 1216,
+        "y": -351,
+        "width": 184,
+        "height": 220,
+        "right": 1400,
+        "bottom": -131
+      }
+    },
+    {
+      "tag": "IMG",
+      "id": "",
+      "className": "attachment-large size-large",
+      "position": {
+        "x": 1216,
+        "y": -351,
+        "width": 184,
+        "height": 184,
+        "right": 1400,
+        "bottom": -167
+      }
+    },
+    {
+      "tag": "A",
+      "id": "",
+      "className": "wp-block-whitehouse-header__menu-feature",
+      "position": {
+        "x": 1012,
+        "y": -351,
+        "width": 184,
+        "height": 220,
+        "right": 1196,
+        "bottom": -131
+      }
+    },
+    {
+      "tag": "IMG",
+      "id": "",
+      "className": "attachment-large size-large",
+      "position": {
+        "x": 1012,
+        "y": -351,
+        "width": 184,
+        "height": 184,
+        "right": 1196,
+        "bottom": -167
+      }
+    },
+    {
+      "tag": "A",
+      "id": "",
+      "className": "wp-block-whitehouse-header__menu-feature",
+      "position": {
+        "x": 1216,
+        "y": -351,
+        "width": 184,
+        "height": 220,
+        "right": 1400,
+        "bottom": -131
+      }
+    },
+    {
+      "tag": "IMG",
+      "id": "",
+      "className": "attachment-large size-large",
+      "position": {
+        "x": 1216,
+        "y": -351,
+        "width": 184,
+        "height": 184,
+        "right": 1400,
+        "bottom": -167
+      }
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "className": "wp-block-whitehouse-header__overlay",
+      "position": {
+        "x": 0,
+        "y": 0,
+        "width": 1440,
+        "height": 1000,
+        "right": 1440,
+        "bottom": 1000
+      }
+    },
+    {
+      "tag": "MAIN",
+      "id": "wp--skip-link--target",
+      "className": "wp-block-group site-content is-layout-flow wp-block-group-is-layout-flow",
+      "position": {
+        "x": 0,
+        "y": 154,
+        "width": 1440,
+        "height": 1000,
+        "right": 1440,
+        "bottom": 1154
+      }
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "className": "entry-content wp-block-post-content is-layout-flow wp-block-post-content-is-layout-flow",
+      "position": {
+        "x": 0,
+        "y": 154,
+        "width": 1440,
+        "height": 1000,
+        "right": 1440,
+        "bottom": 1154
+      }
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "className": "wp-block-whitehouse-raw-html",
+      "position": {
+        "x": 0,
+        "y": 154,
+        "width": 1440,
+        "height": 1000,
+        "right": 1440,
+        "bottom": 1154
+      }
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "className": "game-body",
+      "position": {
+        "x": 0,
+        "y": 154,
+        "width": 1440,
+        "height": 1000,
+        "right": 1440,
+        "bottom": 1154
+      }
+    },
+    {
+      "tag": "MAIN",
+      "id": "game",
+      "className": "stage",
+      "position": {
+        "x": 0,
+        "y": 154,
+        "width": 1440,
+        "height": 956,
+        "right": 1440,
+        "bottom": 1110
+      }
+    },
+    {
+      "tag": "CANVAS",
+      "id": "",
+      "className": "pixel-screen",
+      "position": {
+        "x": 0,
+        "y": 154,
+        "width": 1440,
+        "height": 956,
+        "right": 1440,
+        "bottom": 1110
+      }
+    },
+    {
+      "tag": "FOOTER",
+      "id": "",
+      "className": "alignfull site-footer wp-block-template-part",
+      "position": {
+        "x": 0,
+        "y": 1154,
+        "width": 1440,
+        "height": 539,
+        "right": 1440,
+        "bottom": 1693
+      }
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "className": "wp-block-whitehouse-footer wp-block-whitehouse-footer-v2",
+      "position": {
+        "x": 0,
+        "y": 1154,
+        "width": 1440,
+        "height": 539,
+        "right": 1440,
+        "bottom": 1693
+      }
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "className": "wp-block-whitehouse-footer__inner-container",
+      "position": {
+        "x": 0,
+        "y": 1154,
+        "width": 1440,
+        "height": 539,
+        "right": 1440,
+        "bottom": 1693
+      }
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "className": "wp-block-whitehouse-footer__navigation has-3-menus-with-end",
+      "position": {
+        "x": 0,
+        "y": 1154,
+        "width": 1440,
+        "height": 393,
+        "right": 1440,
+        "bottom": 1547
+      }
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "className": "wp-block-whitehouse-footer__navigation--inner-container",
+      "position": {
+        "x": 40,
+        "y": 1218,
+        "width": 1360,
+        "height": 265,
+        "right": 1400,
+        "bottom": 1483
+      }
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "className": "wp-block-whitehouse-footer__menu",
+      "position": {
+        "x": 40,
+        "y": 1218,
+        "width": 226,
+        "height": 265,
+        "right": 266,
+        "bottom": 1483
+      }
+    },
+    {
+      "tag": "NAV",
+      "id": "",
+      "className": "wp-block-whitehouse-footer__menu-navigation",
+      "position": {
+        "x": 40,
+        "y": 1218,
+        "width": 226,
+        "height": 191,
+        "right": 266,
+        "bottom": 1409
+      }
+    },
+    {
+      "tag": "UL",
+      "id": "menu-about",
+      "className": "menu",
+      "position": {
+        "x": 40,
+        "y": 1245,
+        "width": 226,
+        "height": 164,
+        "right": 266,
+        "bottom": 1409
+      }
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "className": "wp-block-whitehouse-footer__menu",
+      "position": {
+        "x": 298,
+        "y": 1218,
+        "width": 226,
+        "height": 265,
+        "right": 525,
+        "bottom": 1483
+      }
+    },
+    {
+      "tag": "NAV",
+      "id": "",
+      "className": "wp-block-whitehouse-footer__menu-navigation",
+      "position": {
+        "x": 298,
+        "y": 1218,
+        "width": 226,
+        "height": 191,
+        "right": 525,
+        "bottom": 1409
+      }
+    },
+    {
+      "tag": "UL",
+      "id": "menu-media",
+      "className": "menu",
+      "position": {
+        "x": 298,
+        "y": 1245,
+        "width": 226,
+        "height": 164,
+        "right": 525,
+        "bottom": 1409
+      }
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "className": "wp-block-whitehouse-footer__menu",
+      "position": {
+        "x": 557,
+        "y": 1218,
+        "width": 226,
+        "height": 265,
+        "right": 783,
+        "bottom": 1483
+      }
+    },
+    {
+      "tag": "NAV",
+      "id": "",
+      "className": "wp-block-whitehouse-footer__menu-navigation",
+      "position": {
+        "x": 557,
+        "y": 1218,
+        "width": 226,
+        "height": 191,
+        "right": 783,
+        "bottom": 1409
+      }
+    },
+    {
+      "tag": "UL",
+      "id": "menu-initiatives",
+      "className": "menu",
+      "position": {
+        "x": 557,
+        "y": 1245,
+        "width": 226,
+        "height": 164,
+        "right": 783,
+        "bottom": 1409
+      }
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "className": "wp-block-whitehouse-footer__menu-end",
+      "position": {
+        "x": 960,
+        "y": 1218,
+        "width": 440,
+        "height": 265,
+        "right": 1400,
+        "bottom": 1483
+      }
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "className": "wp-block-whitehouse-footer__bottom",
+      "position": {
+        "x": 0,
+        "y": 1547,
+        "width": 1440,
+        "height": 146,
+        "right": 1440,
+        "bottom": 1693
+      }
+    }
+  ],
+  "scripts": [
+    "https://www.googletagmanager.com/gtag/js?id=G-5S5VLE733W&cx=c&gtm=4e6c20h2",
+    "https://www.googletagmanager.com/gtm.js?id=GTM-NRKGZJZM",
+    "https://chimpstatic.com/mcjs-connected/js/users/255057cc391ca0facb169b81c/eaf82965b0829651ba8ee6ff0.js",
+    "inline script",
+    "https://www.whitehouse.gov/wp-content/themes/whitehouse/blocks/notifications-opt-in/view.js?ver=a9b582238fdb7fffbd68",
+    "inline script",
+    "inline script",
+    "https://www.whitehouse.gov/wp-content/themes/whitehouse/blocks/newsletter-field/view.js?ver=e3152d11bb80102c3235",
+    "inline script",
+    "inline script",
+    "inline script",
+    "https://www.whitehouse.gov/wp-content/themes/whitehouse/blocks/header-v2/view.js?ver=97a636e0cb658c632554",
+    "inline script",
+    "inline script",
+    "inline script",
+    "inline script",
+    "https://www.whitehouse.gov/_static/??-eJyFjtEKwjAMRX/ILirswQfxW2oatnRtUpp2/r7bw0AQ9Ckk5+Zw4VUcqjSSBph4Gy53V1KfWAy8iHZByvv96St4M2oG8RsN0U7wU6ZCxpP45HSlWjmQHb5SNZf2X5F4pY8O++pwJlyOVxZMfRdvNLA1mFUXGzLLlnjkO97wOo4e/Tlc4huMF16U",
+    "https://www.whitehouse.gov/wp-includes/js/dist/i18n.min.js?ver=1dfe7db3940c23ea9216",
+    "inline script",
+    "inline script",
+    "https://www.whitehouse.gov/wp-content/mu-plugins/wp-parsely-3.26/build/loader.js?ver=ecf94842061bea03d54b",
+    "https://cdn.parsely.com/keys/whitehouse.gov/p.js?ver=3.26.1",
+    "https://www.whitehouse.gov/wp-content/themes/whitehouse/assets/js/main.js?m=910759af6359g",
+    "https://form-assets.mailchimp.com/snippet/account/227922038?site=eaf82965b0829651ba8ee6ff0"
+  ],
+  "frames": [],
+  "resources": [
+    "https://www.whitehouse.gov/wp-content/themes/whitehouse/blocks/header-v2/style-index.css?m=484509e1585eg",
+    "https://www.whitehouse.gov/wp-content/client-mu-plugins/announcement-bar/assets/css/announcement-bar.css?m=c26c8c7c537dg",
+    "https://www.whitehouse.gov/_static/??/wp-content/themes/whitehouse/style.css,/wp-content/themes/whitehouse/assets/css/main.css?m=97f6cd85cef2",
+    "https://www.whitehouse.gov/wp-content/themes/whitehouse/blocks/notifications-opt-in/view.js?ver=a9b582238fdb7fffbd68",
+    "https://www.whitehouse.gov/wp-content/themes/whitehouse/assets/fonts/instrument-sans/InstrumentSans-Regular.woff2",
+    "https://www.whitehouse.gov/wp-content/themes/whitehouse/assets/fonts/instrument-sans/InstrumentSans-Italic.woff2",
+    "https://www.whitehouse.gov/wp-content/themes/whitehouse/assets/fonts/instrument-sans/InstrumentSans-MediumItalic.woff2",
+    "https://www.whitehouse.gov/wp-content/themes/whitehouse/assets/fonts/instrument-sans/InstrumentSans-Medium.woff2",
+    "https://www.whitehouse.gov/wp-content/themes/whitehouse/assets/fonts/instrument-sans/InstrumentSans-SemiBold.woff2",
+    "https://www.whitehouse.gov/wp-content/themes/whitehouse/assets/fonts/instrument-sans/InstrumentSans-SemiBoldItalic.woff2",
+    "https://www.whitehouse.gov/wp-content/themes/whitehouse/assets/fonts/instrument-sans/InstrumentSans-BoldItalic.woff2",
+    "https://www.whitehouse.gov/wp-content/themes/whitehouse/assets/fonts/instrument-sans/InstrumentSans-Bold.woff2",
+    "https://www.whitehouse.gov/wp-content/themes/whitehouse/assets/fonts/instrument-serif/InstrumentSerif-Regular.woff2",
+    "https://www.whitehouse.gov/wp-content/themes/whitehouse/assets/fonts/instrument-serif/InstrumentSerif-Italic.woff2",
+    "https://www.whitehouse.gov/wp-content/themes/whitehouse/assets/fonts/nord/NORD-Thin.woff2",
+    "https://www.whitehouse.gov/wp-content/themes/whitehouse/assets/fonts/nord/NORD-ThinItalic.woff2",
+    "https://www.whitehouse.gov/wp-content/themes/whitehouse/assets/fonts/nord/NORD-Light.woff2",
+    "https://www.whitehouse.gov/wp-content/themes/whitehouse/assets/fonts/nord/NORD-LightItalic.woff2",
+    "https://www.whitehouse.gov/wp-content/themes/whitehouse/assets/fonts/nord/NORD-BookItalic.woff2",
+    "https://www.whitehouse.gov/wp-content/themes/whitehouse/assets/fonts/nord/NORD-Book.woff2",
+    "https://www.whitehouse.gov/wp-content/themes/whitehouse/assets/fonts/nord/NORD-Italic.woff2",
+    "https://www.whitehouse.gov/wp-content/themes/whitehouse/assets/fonts/nord/NORD-Regular.woff2",
+    "https://www.whitehouse.gov/wp-content/themes/whitehouse/assets/fonts/nord/NORD-MediumItalic.woff2",
+    "https://www.whitehouse.gov/wp-content/themes/whitehouse/assets/fonts/nord/NORD-Medium.woff2",
+    "https://www.whitehouse.gov/wp-content/themes/whitehouse/assets/fonts/nord/NORD-Bold.woff2",
+    "https://www.whitehouse.gov/wp-content/themes/whitehouse/assets/fonts/nord/NORD-BoldItalic.woff2",
+    "https://www.whitehouse.gov/wp-content/themes/whitehouse/assets/fonts/nord/NORD-Black.woff2",
+    "https://www.whitehouse.gov/wp-content/themes/whitehouse/assets/fonts/nord/NORD-BlackItalic.woff2",
+    "https://www.whitehouse.gov/wp-content/themes/whitehouse/blocks/newsletter-field/view.js?ver=e3152d11bb80102c3235",
+    "https://www.whitehouse.gov/wp-includes/js/dist/script-modules/interactivity/index.min.js?ver=6a43cba92ed701f32cd9",
+    "https://www.whitehouse.gov/wp-content/themes/whitehouse/assets/img/whitehouse-47-logo.webp",
+    "https://www.whitehouse.gov/wp-content/themes/whitehouse/assets/img/whitehouse-47-logo-blue.webp",
+    "https://www.whitehouse.gov/wp-content/uploads/2026/08/apple.png",
+    "https://www.whitehouse.gov/wp-content/uploads/2026/08/play.png",
+    "https://www.whitehouse.gov/wp-content/uploads/2026/08/chrome.png",
+    "https://www.whitehouse.gov/wp-content/uploads/2026/08/safari.png",
+    "https://www.whitehouse.gov/wp-content/uploads/2026/08/firefox.png",
+    "https://www.whitehouse.gov/wp-content/themes/whitehouse/blocks/header-v2/view.js?ver=97a636e0cb658c632554",
+    "https://www.whitehouse.gov/wp-content/uploads/2026/08/exten.png",
+    "https://www.whitehouse.gov/_static/??-eJyFjtEKwjAMRX/ILirswQfxW2oatnRtUpp2/r7bw0AQ9Ckk5+Zw4VUcqjSSBph4Gy53V1KfWAy8iHZByvv96St4M2oG8RsN0U7wU6ZCxpP45HSlWjmQHb5SNZf2X5F4pY8O++pwJlyOVxZMfRdvNLA1mFUXGzLLlnjkO97wOo4e/Tlc4huMF16U",
+    "https://www.whitehouse.gov/wp-includes/js/dist/i18n.min.js?ver=1dfe7db3940c23ea9216",
+    "https://www.whitehouse.gov/wp-content/mu-plugins/wp-parsely-3.26/build/loader.js?ver=ecf94842061bea03d54b",
+    "https://cdn.parsely.com/keys/whitehouse.gov/p.js?ver=3.26.1",
+    "https://www.whitehouse.gov/wp-content/themes/whitehouse/assets/js/main.js?m=910759af6359g",
+    "https://chimpstatic.com/mcjs-connected/js/users/255057cc391ca0facb169b81c/eaf82965b0829651ba8ee6ff0.js",
+    "https://www.googletagmanager.com/gtm.js?id=GTM-NRKGZJZM",
+    "https://www.whitehouse.gov/wp-content/uploads/2026/04/WH-Mobile-App.png?resize=535,600",
+    "https://www.whitehouse.gov/wp-content/uploads/2026/01/54986761298_15680bb214_o.jpg?w=419",
+    "https://www.whitehouse.gov/wp-content/uploads/2026/01/President-Donald-Trump-Official-Presidential-Portrait.png-1-1.jpg?resize=541,600",
+    "https://www.whitehouse.gov/wp-content/uploads/2026/01/Vice-President-J.D.-Vance.jpg-1.jpg?resize=540,600",
+    "https://www.whitehouse.gov/wp-content/uploads/2026/01/54986761568_b5b3e6aa96_o-1.jpg?resize=540,600",
+    "https://www.whitehouse.gov/wp-content/uploads/2026/01/Screenshot-2026-01-21-at-10.13.23-AM-3.jpg?resize=540,600",
+    "https://www.whitehouse.gov/wp-content/uploads/2026/01/Screenshot-2026-01-21-at-10.36.30-AM-2.jpg?resize=540,600",
+    "https://www.whitehouse.gov/wp-content/uploads/2026/01/Group-633658.jpg?resize=540,600",
+    "https://www.whitehouse.gov/wp-content/uploads/2026/01/Screenshot-2026-01-21-at-10.39.15-AM-1.jpg?resize=540,600",
+    "https://www.whitehouse.gov/wp-content/uploads/2026/01/Screenshot-2025-04-10-at-11.52.53-AM-7-1.jpg?resize=600,518",
+    "https://www.whitehouse.gov/wp-content/uploads/2026/01/White-House-State-Ballroom-Interior-View-Looking-South-Up.jpeg-1.jpg?resize=540,600",
+    "https://www.whitehouse.gov/live.json",
+    "https://api.parsely.com/v2/profile?apikey=whitehouse.gov&uuid=pid%3D4b34dbbd-6760-4649-9a55-36a944268f2e&url=https%3A%2F%2Fwww.whitehouse.gov%2Farcade%2Frio-run%2F",
+    "https://p1.parsely.com/px/?rand=1796308522797&plid=23dc1801-3cf9-4bfe-ac4b-ee9210b69586&idsite=whitehouse.gov&url=https%3A%2F%2Fwww.whitehouse.gov%2Farcade%2Frio-run%2F&urlref=&screen=1440x1000%7C1440x1000%7C24&data=%7B%7D&sid=1&surl=https%3A%2F%2Fwww.whitehouse.gov%2Farcade%2Frio-run%2F&sref=&sts=1796308522794&slts=0&title=Rio+Run+%E2%80%93+The+White+House&date=Thu+Dec+03+2026+14%3A35%3A22+GMT%2B0000+(Coordinated+Universal+Time)&action=pageview&pvid=79855961-a264-4fdd-a236-8f691e474fb7&u=pid%3D4b34dbbd-6760-4649-9a55-36a944268f2e",
+    "https://form-assets.mailchimp.com/snippet/account/227922038?site=eaf82965b0829651ba8ee6ff0",
+    "https://www.googletagmanager.com/gtag/js?id=G-5S5VLE733W&cx=c&gtm=4e6c20h2",
+    "https://form-assets.mailchimp.com/snippet/config/227922038?site=eaf82965b0829651ba8ee6ff0",
+    "https://form-assets.mailchimp.com/snippet/account/bundle/3493.d191f94805449d07ba67.js",
+    "https://form-assets.mailchimp.com/snippet/account/bundle/6347.44de0a037e8e5ae4e2c1.js",
+    "https://form-assets.mailchimp.com/snippet/account/bundle/9874.a23b803733313aa5ebae.js",
+    "https://www.google-analytics.com/g/collect?v=2&tid=G-5S5VLE733W&gtm=45je6c20h2v9203960744za20ozb9203961997zd9203961997xf1&_p=1796308522519&gcd=13l3l3l3l1l1&npa=0&dma=0&_eu=EA&cid=645420914.1796308523&frm=0&ir=1&ngs=1&pscdl=noapi&rcb=17&sr=1440x1000&uaa=x86&uab=64&uafvl=HeadlessChrome%3B159.0.8154.6%7CNot%252FA)Brand%3B8.0.0.0%7CChromium%3B159.0.8154.6&uam=&uamb=0&uap=Linux&uapv=&uaw=0&ul=en-us&_s=1&tag_exp=0~115616985~115938465~115938469~120213116~120385422~123785233&sid=1796308523&sct=1&seg=0&dl=https%3A%2F%2Fwww.whitehouse.gov%2Farcade%2Frio-run%2F&dt=Rio%20Run%20%E2%80%93%20The%20White%20House&_tu=QA&en=page_view&_fv=1&_nsi=1&_ss=1&gap.plf=5&ep.clean_page_path=%2Farcade%2Frio-run%2F&ep.page_language=en-US&ep.site_section_primary=arcade&ep.site_section_secondary=rio-run&ep.site_section_tertiary=&ep.full_page_url=https%3A%2F%2Fwww.whitehouse.gov%2Farcade%2Frio-run%2F&ep.page_date=2026-09-03&ep.page_post_type=page&tfd=1295",
+    "https://form-assets.mailchimp.com/snippet/account/bundle/7701.53f27c4f8d6411d52f1e.js",
+    "https://form-assets.mailchimp.com/snippet/account/bundle/4889.ee3947f49d63a526b7a6.js",
+    "https://form-assets.mailchimp.com/snippet/account/bundle/5657.0183556e48fc16724f39.js",
+    "https://www.google-analytics.com/g/collect?v=2&tid=G-5S5VLE733W&gtm=45je6c20h2v9203960744z89203961997za20gzb9203961997zd9203961997xf1&_p=1796308522519&gcd=13l3l3l3l1l1&npa=0&dma=0&_eu=EAAAAAQ&cid=645420914.1796308523&frm=0&ir=1&ngs=1&pscdl=noapi&rcb=17&sr=1440x1000&uaa=x86&uab=64&uafvl=HeadlessChrome%3B159.0.8154.6%7CNot%252FA)Brand%3B8.0.0.0%7CChromium%3B159.0.8154.6&uam=&uamb=0&uap=Linux&uapv=&uaw=0&ul=en-us&tag_exp=0~115616985~115938465~115938469~120213116~120385422~123785233&sid=1796308523&sct=1&seg=0&dl=https%3A%2F%2Fwww.whitehouse.gov%2Farcade%2Frio-run%2F&dt=Rio%20Run%20%E2%80%93%20The%20White%20House&_tu=QA&_s=2&tfd=6360"
+  ],
+  "keyboardEvents": "Arrow keys, WASD, M, R",
+  "javascriptErrors": []
+}

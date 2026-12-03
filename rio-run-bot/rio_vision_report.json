@@ -1,0 +1,14 @@
+{
+  "version": "2.4",
+  "method": "template matching",
+  "template": "blue_suit_template.png",
+  "player_detected": true,
+  "best_match": {
+    "score": 0.897348940372467,
+    "x": 521,
+    "y": 663,
+    "width": 40,
+    "height": 48,
+    "scale": 1.0
+  }
+}
